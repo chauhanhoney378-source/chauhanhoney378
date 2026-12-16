@@ -1,76 +1,78 @@
+<p align="center">
+  <img src="https://via.placeholder.com/1200x260/120916/ff4fa3?text=SACHIN_CHAUHAN+%7C+Full+Stack+%26+Frontend+Developer" alt="Banner" width="100%" />
+</p>
 
+<h1 align="center">Hey there, I'm SACHIN_CHAUHAN</h1>
+<h3 align="center">Open Source Enthusiast &amp; Web Developer</h3>
 
-\<div align="center">
-
-# ✦ SACHIN CHAUHAN ✦
-
-### FULL STACK DEVELOPER
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:080808,50:44252F,100\:B76E79&height=200&section=header&text=Welcome%20To%20My%20Profile&fontSize=35&fontColor=F5D5D5&fontAlignY=38&desc=Building%20Digital%20Experiences&descAlignY=58&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=0:080808,50:44252F,100\:B76E79\&height=200\&section=header\&text=Welcome%20To%20My%20Profile\&fontSize=35\&fontColor=F5D5D5\&fontAlignY=38\&desc=Building%20Digital%20Experiences\&descAlignY=58\&descSize=16)" width="100%"/>
-
-\<img src="[https://readme-typing-svg.demolab.com?font=Georgia&size=22&duration=3000&pause=1000&color=B76E79&center=true&vCenter=true&width=600&lines=Frontend+Developer;React+JS+Enthusiast;Creative+Web+Designer;Turning+Ideas+Into+Reality](https://readme-typing-svg.demolab.com?font=Georgia\&size=22\&duration=3000\&pause=1000\&color=B76E79\&center=true\&vCenter=true\&width=600\&lines=Frontend+Developer;React+JS+Enthusiast;Creative+Web+Designer;Turning+Ideas+Into+Reality)" />
-
-\</div>
-
----
-
-## ✦ ABOUT ME
-
-- 👨‍💻 Passionate Web Developer
-- ⚛️ Learning and building with React.js
-- 🎨 Interested in modern UI/UX design
-- 🚀 Building creative and interactive websites
-- 📚 Always learning new technologies
+<p align="center">
+  <a href="https://github.com/YOUR_USERNAME?tab=followers">
+    <img src="https://img.shields.io/github/followers/YOUR_USERNAME?label=FOLLOWERS&style=for-the-badge&color=ff4fa3&labelColor=241122&logo=github&logoColor=white" alt="Followers" />
+  </a>
+  <a href="https://github.com/YOUR_USERNAME?tab=repositories">
+    <img src="https://img.shields.io/github/stars/YOUR_USERNAME?label=STARS&style=for-the-badge&color=ff4fa3&labelColor=241122&logo=star&logoColor=white" alt="Stars" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=PROFILE%20VIEWS&style=for-the-badge&color=ff4fa3&labelColor=241122" alt="Profile Views" />
+</p>
 
 ---
 
-## ✦ TECH STACK
+## 🌸 About Me
 
-\<div align="center">
-
-\<img src="[https://skillicons.dev/icons?i=html,css,js,react,redux,bootstrap,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=html,css,js,react,redux,bootstrap,git,github,vscode\&theme=dark)" />
-
-\</div>
-
----
-
-## ✦ GITHUB STATISTICS
-
-\<div align="center">
-
-\<img width="48%" src="[https://github-readme-stats.vercel.app/api?username=chauhanhoney378&show_icons=true&bg_color=0D0D0D&title_color=B76E79&text_color=E8D7D5&icon_color=B76E79&border_color=44252F](https://github-readme-stats.vercel.app/api?username=chauhanhoney378\&show_icons=true\&bg_color=0D0D0D\&title_color=B76E79\&text_color=E8D7D5\&icon_color=B76E79\&border_color=44252F)"/>
-
-\<img width="48%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=chauhanhoney378&layout=compact&bg_color=0D0D0D&title_color=B76E79&text_color=E8D7D5&border_color=44252F](https://github-readme-stats.vercel.app/api/top-langs/?username=chauhanhoney378\&layout=compact\&bg_color=0D0D0D\&title_color=B76E79\&text_color=E8D7D5\&border_color=44252F)"/>
-
-\</div>
+* 💻 **Frontend & Full-Stack Developer** building clean, fast, and responsive web applications.
+* 🚀 Currently diving deeper into **React, JavaScript (ES6+), Tailwind CSS, and modern tooling**.
+* 🛠️ Love turning ideas into real projects and building clean UIs.
+* 🌱 Always learning, experimenting, and shipping better code every week.
 
 ---
 
-## ✦ CONNECT WITH ME
+## 🛠️ Tech Stack
 
-\<div align="center">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,tailwind,nodejs,git,github,vscode,npm" alt="Tech Stack" />
+</p>
 
-\<a href="[https://github.com/chauhanhoney378](https://github.com/chauhanhoney378)"> \<img src="[https://img.shields.io/badge/GitHub-0D0D0D?style=for-the-badge&logo=github&logoColor=B76E79](https://img.shields.io/badge/GitHub-0D0D0D?style=for-the-badge\&logo=github\&logoColor=B76E79)"/> \</a>
+---
 
-\</div>
+## 📊 GitHub Analytics
 
-\<div align="center">
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=140b18&title_color=ff69b4&icon_color=ff69b4&text_color=e6d6f0" alt="GitHub Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=140b18&ring=ff69b4&fire=ff69b4&currStreakLabel=ff69b4" alt="GitHub Streak" />
+</p>
 
-### ✧ CODE • CREATE • INNOVATE ✧
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=140b18&color=ff69b4&line=ff4fa3&point=ffffff&area=true&area_color=ff4fa3&hide_border=true" alt="Contribution Graph" width="90%" />
+</p>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:080808,50:44252F,100\:B76E79&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:080808,50:44252F,100\:B76E79\&height=100\&section=footer)"/>
-<div align="center">
+---
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:44252F,100:B76E79&height=220&section=header&text=HONEY%20CHAUHAN&fontSize=45&fontColor=F5D5D5&animation=fadeIn" width="100%"/>
+## 🌐 Let's Connect
 
-<br/>
+<p align="center">
+  <a href="https://linkedin.com/in/YOUR_LINKEDIN">
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://x.com/YOUR_X_HANDLE">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+  </a>
+  <a href="https://instagram.com/YOUR_INSTAGRAM">
+    <img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://youtube.com/@YOUR_YOUTUBE">
+    <img src="https://img.shields.io/badge/YOUTUBE-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+  </a>
+  <a href="mailto:YOUR_EMAIL@example.com">
+    <img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=22&duration=3000&pause=1000&color=B76E79&center=true&vCenter=true&width=600&lines=Frontend+Developer;React+JS+Developer;Creative+Web+Designer" />
+<p align="center"><strong>See you in the next commit 🌸</strong></p>
 
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=html,css,js,react,redux,git,github,vscode&theme=dark" />
-
-</div>
-
-\</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-snake.svg" />
+    <img alt="github contribution snake" src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-snake.svg" />
+  </picture>
+</p>
